@@ -1,0 +1,13 @@
+Order ID,Bill Date,Item Name,Category,Qty,Unit Price,Cost Price,Discount
+ORD-1001,2026-10-01,Linen Casual Shirt,Shirts,2,1499,820,100
+ORD-1002,2026-10-01,Slim Fit Denim,Jeans,1,2199,1150,0
+ORD-1003,2026-10-02,Cotton Polo Tee,T-Shirts,3,799,390,50
+ORD-1004,2026-10-03,Linen Casual Shirt,Shirts,1,1499,820,0
+ORD-1005,2026-10-03,Floral Summer Dress,Dresses,2,2499,1300,200
+ORD-1006,2026-10-04,Slim Fit Denim,Jeans,2,2199,1150,0
+ORD-1007,2026-10-05,Floral Summer Dress,Dresses,3,2499,1300,0
+ORD-1008,2026-10-06,Cotton Polo Tee,T-Shirts,4,799,390,0
+ORD-1009,2026-10-07,Linen Casual Shirt,Shirts,2,1499,820,0
+ORD-1010,2026-10-08,Wool Blend Cardigan,Outerwear,1,3299,1800,0
+ORD-1011,2026-10-10,Floral Summer Dress,Dresses,2,2499,1300,150
+ORD-1012,2026-10-11,Slim Fit Denim,Jeans,3,2199,1150,0

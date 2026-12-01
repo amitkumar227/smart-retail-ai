@@ -1,0 +1,30 @@
+[project]
+name = "smartretail-ml-engine"
+version = "0.1.0"
+description = "Preprocessing, feature engineering, demand forecasting, and inventory intelligence for SmartRetail AI"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "scikit-learn>=1.5.0",
+    "lightgbm>=4.3.0",
+    "openpyxl>=3.1.2",
+    "joblib>=1.4.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = [
+    "ml_engine",
+    "ml_engine.preprocessing",
+    "ml_engine.feature_engineering",
+    "ml_engine.training",
+    "ml_engine.forecasting",
+    "ml_engine.inventory",
+]
+
+[tool.setuptools.package-dir]
+ml_engine = "."
